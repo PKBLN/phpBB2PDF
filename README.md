@@ -29,8 +29,9 @@ A powerful command-line tool to convert PHPBB forum MySQL dumps into well-format
 
 1. Download the latest release
 2. Extract to a folder
-3. Place your MySQL dump file (`.sql`) in the same folder
-4. Run `PHPBB2PDF.exe`
+3. double click `build.bat`
+4. Place your MySQL dump file (`.sql`) in the same folder
+5. Run `PHPBB2PDF.exe`
 
 ## Usage
 
